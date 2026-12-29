@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Account balance",
+    "description": "Shows the signed-in DeepSeek account balance as a compact single row above the account avatar in the expanded sidebar: wallet icon, Balance label, amount, and refresh button. Clicking the icon, label, amount, or empty space in that region opens the same embedded usage page as Settings → Usage inside DSH; plain Web opens the Host-provided usage page in a new tab. The refresh button only refreshes the balance. Positive bonus balances appear in hover and assistive text instead of adding visible labels. Refreshes automatically every 30 seconds and on demand; a failed refresh keeps the last amount visible with a warning-colored retry icon. Signed-out or API-key-only setups show nothing. Turning the plugin off removes only this row and never changes the account."
+  }
+}
